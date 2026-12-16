@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T03:29:08+08:00",
+  "last_updated": "2026-12-16T19:42:27+08:00",
   "ai_news": [
     {
       "title": "2026年第九期中国科技会堂论坛聚焦大模型与智能算力",
@@ -84,45 +84,45 @@
   ],
   "stocks": [
     {
-      "name": "AMD",
-      "code": "AMD",
-      "price": 422.28,
-      "change": 3.37,
-      "analysis": ""
-    },
-    {
-      "name": "特斯拉",
-      "code": "TSLA",
-      "price": 367.23,
-      "change": 1.28,
+      "name": "英伟达",
+      "code": "NVDA",
+      "price": NaN,
+      "change": NaN,
       "analysis": ""
     },
     {
       "name": "微软",
       "code": "MSFT",
-      "price": 425.62,
-      "change": -0.6,
+      "price": NaN,
+      "change": NaN,
       "analysis": ""
     },
     {
       "name": "谷歌",
       "code": "GOOGL",
-      "price": 264.23,
-      "change": -0.88,
+      "price": NaN,
+      "change": NaN,
+      "analysis": ""
+    },
+    {
+      "name": "AMD",
+      "code": "AMD",
+      "price": NaN,
+      "change": NaN,
       "analysis": ""
     },
     {
       "name": "百度",
       "code": "BIDU",
-      "price": 62.73,
-      "change": -2.0,
+      "price": NaN,
+      "change": NaN,
       "analysis": ""
     },
     {
-      "name": "英伟达",
-      "code": "NVDA",
-      "price": 120.96,
-      "change": -2.16,
+      "name": "特斯拉",
+      "code": "TSLA",
+      "price": NaN,
+      "change": NaN,
       "analysis": ""
     }
   ],
